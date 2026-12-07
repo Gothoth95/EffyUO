@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.07-1848",
-    "message":  "Timer personalizzati (circolari o a barra), name plates con barra della vita regolabile e filtro per notoriety, grid container con colori a scelta, aggiornamento dal client.",
+    "version":  "2026.12.07-1912",
+    "message":  "Timer personalizzati: partono all\u0027uso dell\u0027oggetto senza azzerarsi durante il cooldown; scegliendo la grafica da un oggetto l\u0027avvio si attiva da solo.",
     "files":  [
                   {
                       "path":  "Avvia - Assistant interno.bat",
@@ -39,8 +39,8 @@
                   },
                   {
                       "path":  "cuo.dll",
-                      "size":  5306368,
-                      "sha256":  "6D49A575CAD7321555F3CDF0A4F21CEE5551F91FC7E58B57CBF096235CF7C6DB"
+                      "size":  5306880,
+                      "sha256":  "7D3EAB868B1B0B0ABCD1C1B02721CA57714FF30FBB595D8F37C11DB7538D386A"
                   },
                   {
                       "path":  "cuo.exe",
