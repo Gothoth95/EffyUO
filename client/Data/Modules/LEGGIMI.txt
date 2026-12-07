@@ -1,0 +1,15 @@
+Cartella Modules dell'assistant interno (come <ClassicAssist>\Modules).
+
+Metti qui i file .py di supporto condivisi tra piu' macro, ad esempio
+"miei_helper.py", e importali da qualsiasi macro con:
+
+    import miei_helper
+    from miei_helper import qualcosa
+
+Dentro un modulo i comandi delle macro NON sono globali (come in ClassicAssist):
+importali in cima al file, ad esempio:
+
+    from ClassicAssist.Data.Macros.Commands.MainCommands import *
+    from ClassicAssist.Data.Macros.Commands.ObjectCommands import *
+
+Puoi copiare qui i moduli che usavi nella cartella Modules di ClassicAssist.

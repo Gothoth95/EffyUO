@@ -348,6 +348,10 @@ Tutti i 257 comandi ClassicAssist (LvX)
   SetTimer(name, milliseconds=0)
   Timer(name)
   TimerMsg(name)
+  StartTimerGump(name, seconds=0)   timer Effy a schermo (lo crea se non esiste)
+  StopTimerGump(name)
+  TimerGumpRemaining(name)          millisecondi rimasti
+  TimerGumpExists(name)
 
 [Bacchette]
   EquipWand(wandName, minimumCharges=-1)
