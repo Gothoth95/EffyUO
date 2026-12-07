@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.07-1912",
-    "message":  "Timer personalizzati: partono all\u0027uso dell\u0027oggetto senza azzerarsi durante il cooldown; scegliendo la grafica da un oggetto l\u0027avvio si attiva da solo.",
+    "version":  "2026.12.07-1919",
+    "message":  "Name plates: l\u0027altezza ora si regola fino a 0%.",
     "files":  [
                   {
                       "path":  "Avvia - Assistant interno.bat",
@@ -40,7 +40,7 @@
                   {
                       "path":  "cuo.dll",
                       "size":  5306880,
-                      "sha256":  "7D3EAB868B1B0B0ABCD1C1B02721CA57714FF30FBB595D8F37C11DB7538D386A"
+                      "sha256":  "7E06DA442462D4F7F7A49E827CBAEADEC59D52DB07350DE39FD804762169187F"
                   },
                   {
                       "path":  "cuo.exe",
