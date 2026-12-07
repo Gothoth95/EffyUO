@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.07-1919",
-    "message":  "Name plates: l\u0027altezza ora si regola fino a 0%.",
+    "version":  "2026.12.07-2229",
+    "message":  "ClassicAssist incluso: il client scarica e aggiorna anche l\u0027assistant (Data\\Plugins\\ClassicAssist), con nuova interfaccia e profili protetti dai file rovinati.",
     "files":  [
                   {
                       "path":  "Avvia - Assistant interno.bat",
@@ -15,22 +15,22 @@
                   {
                       "path":  "ClassicUO.Assets.dll",
                       "size":  113152,
-                      "sha256":  "151B54413047A6850D96FCF3DF713E6731DBE873A5865317BD4289C2649E1341"
+                      "sha256":  "D430A8312B424EEF72CE704156CFC16F3F165B14345D8DA051160A32F41CE8EB"
                   },
                   {
                       "path":  "ClassicUO.IO.dll",
                       "size":  31232,
-                      "sha256":  "59C92DE36E3DE6BD3D99A5F7E8F2E9AE263511233715C77599AB516C085D43EB"
+                      "sha256":  "B9E62100239A2C4E12707680B5A727BC5423B4E73E32DC1BE2D736DB423ADE6B"
                   },
                   {
                       "path":  "ClassicUO.Renderer.dll",
                       "size":  215552,
-                      "sha256":  "57FFFC392108743A06DCAF33E281517B6116C16BF5BF189C1F6E9A94E2B324FE"
+                      "sha256":  "25701CB1E71A6F09334954D38FA10024BA0F3DA1F789434C48761F5CB9AE187E"
                   },
                   {
                       "path":  "ClassicUO.Utility.dll",
                       "size":  100864,
-                      "sha256":  "E42E93D91405515212C105B82CF2F425680601914694927DF57417922E0E479D"
+                      "sha256":  "D141AC1826FFDDDAF421CABAF5E26DF7860C617166A474802DEFC8EA484FEB58"
                   },
                   {
                       "path":  "cuo.deps.json",
@@ -39,13 +39,13 @@
                   },
                   {
                       "path":  "cuo.dll",
-                      "size":  5306880,
-                      "sha256":  "7E06DA442462D4F7F7A49E827CBAEADEC59D52DB07350DE39FD804762169187F"
+                      "size":  5307392,
+                      "sha256":  "4331491A12F03FE49A12739F75C1C703D056142316E76599768E5270FEE75C40"
                   },
                   {
                       "path":  "cuo.exe",
                       "size":  228352,
-                      "sha256":  "DDA8924C73C3E8CFBB3E592C3C52544413641C7BEF73BC218DAF0D3DC3DAA04D"
+                      "sha256":  "9DCC8C174FDAD31D6FD46F42E7922940227465B020729FBB5A38E08F22931DAF"
                   },
                   {
                       "path":  "cuo.runtimeconfig.json",
@@ -116,6 +116,816 @@
                       "path":  "Data/Modules/LEGGIMI.txt",
                       "size":  592,
                       "sha256":  "07814F8D31B4ADE512FD0E00663BC49A69893AF107CDB5E38685B16D494605D4"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/AnimatedGif.dll",
+                      "size":  21504,
+                      "sha256":  "BE2FAA161D9F433945279B57B7956B4CBCA7B1AAC45B5C677F0D9ED6D8D24E76"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Azure.Core.dll",
+                      "size":  338368,
+                      "sha256":  "63E7A396AC4EDAF16574709956BE7F54301FA7C99A09B55D368FE5412BC518E8"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/ClassicAssist.Controls.dll",
+                      "size":  72192,
+                      "sha256":  "B9077E578EF4B126C3D2B93A37726434032C1704DAA537CA06B3559506E93D66"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/ClassicAssist.dll",
+                      "size":  2657792,
+                      "sha256":  "8C81326FFFA043DDC004AA3CD97F38AE67E14B4514D95EF494141393A582FAFB"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/ClassicAssist.Shared.dll",
+                      "size":  276480,
+                      "sha256":  "86F5F38BF930B0DBE2CF42F1826A81261CACA2DCA92F98FABF496BE6B0D43584"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/classicassist_api.py",
+                      "size":  26460,
+                      "sha256":  "78EE7D4BE47757E40A4DB29C666AB94BD48B1CFA10202BBBF618AAB42ADEC047"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/CommandLine.dll",
+                      "size":  225280,
+                      "sha256":  "2135B40FA819E58CF1942453E4409BFDEA2BE631077A354B878DE8402BE7E026"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Crc32.NET.dll",
+                      "size":  7680,
+                      "sha256":  "9EAFBEC3431A3DDC072D870DD71F96D4FD421EFF27B3F855FB29DDE31463803A"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/cs/ClassicAssist.Launcher.resources.dll",
+                      "size":  6144,
+                      "sha256":  "5484C9893DD4208FD60475F6D369BFA28219066CDCDCA40BA92D63D5BEEB248F"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/cs/ClassicAssist.resources.dll",
+                      "size":  39424,
+                      "sha256":  "FBA929026A6F8D9DD25BA7176B35CC020C488948269D335E44E5DD90911EE055"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/cs/ClassicAssist.Shared.resources.dll",
+                      "size":  46080,
+                      "sha256":  "D337C402D14458185773996CBDC5342CF03A5ACEDD4185D7F5B846812E37FF5A"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/cs/ClassicAssist.Updater.resources.dll",
+                      "size":  6656,
+                      "sha256":  "989017BBEC295F04A65752CEC79A4EB95D4CED231C52C62D1C27604C2AB76643"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/cs-CZ/Xceed.Wpf.AvalonDock.resources.dll",
+                      "size":  6144,
+                      "sha256":  "A155B8031D6F058807E51C9E895B16F6AF50FBAF8488A3731879C9EC2E7FB846"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/CsvHelper.dll",
+                      "size":  224256,
+                      "sha256":  "F0F2B1BC6CB59200F0E0A447B3836EBC5E790F59E7A7CB36B5770C1EC671C403"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/cuoapi.dll",
+                      "size":  18432,
+                      "sha256":  "FD61B0F5FA22082D87EF37726D75C72A864A62AEDD47061B1EAC9C02C77E3B00"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Data/Bodies.json",
+                      "size":  2178,
+                      "sha256":  "5780BA6CE842361655BBA75C3BDD354FD3F832524AB4A72418C34DE0396890AC"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Data/BuffIcons.json",
+                      "size":  9157,
+                      "sha256":  "1B7F67E099A47811266A7F0BC60539705A7AF6D78460650BAE1A5C88518F0E44"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Data/ContainerGumpIDs.json",
+                      "size":  2300,
+                      "sha256":  "3889D206DD585DA12643ACB23E6D32BAF9CFEC9198F61157229952D7CEFFA8F3"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Data/Filters/Audio/Animals.json",
+                      "size":  2833,
+                      "sha256":  "D1C58A7C4E8C647C9A3FEBA28B48784CCD9D831B30F2122BD6AA921CC91C84C5"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Data/Filters/Audio/Environment.json",
+                      "size":  935,
+                      "sha256":  "75D6B6D2D981A22293C5686582C7996C6343F0C444415AA1F0679CF85D5BDBBB"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Data/Filters/Audio/Monsters.json",
+                      "size":  477,
+                      "sha256":  "2735CF11193AF581D0DD0A341CCA0BF601C461BA6E8B35EEA6ED2760258FDC21"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Data/Filters/Audio/Player.json",
+                      "size":  1584,
+                      "sha256":  "9C48CB72DA7B1A2C5FFBF275DD0A9647AF08BD5B8C44F8D136388965BA60BBC4"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Data/Filters/Audio/Spells.json",
+                      "size":  530,
+                      "sha256":  "2E7D95397E277234E10906FFDD8529A1533546BD7BB2B391E5D7ECFE1F1AA957"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Data/Masteries.json",
+                      "size":  6503,
+                      "sha256":  "BD06593666919091AC2436305F40C9A03F3ED765D3641527808A5CB6151B26AB"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Data/MountID.json",
+                      "size":  846,
+                      "sha256":  "512EDD311D84CE733B62E3F853022226EEF9F5A557F5D5C4D3C9BD664F642FF1"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Data/Properties.json",
+                      "size":  11505,
+                      "sha256":  "0B04919C6D3BD2AEFF8B932A7C3C56D51B250384E69FA7681A9153D56D7D3973"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Data/Regions.json",
+                      "size":  111627,
+                      "sha256":  "4933DB1215DEA440EF3AA3E7DEAA0D2E86C0EDC78D07EE3148A2ECBCC43AD901"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Data/Spells.json",
+                      "size":  26965,
+                      "sha256":  "2B6EF77939C4C711FEDCB65E090FC8CE763A679E38DBD2CB20C549B0925B3C51"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Data/Weapons.json",
+                      "size":  21720,
+                      "sha256":  "0CBE63CA65E9CAC1AF119D66B1854BD991B88CD182AE7AB9D8516F520CA669F8"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/de/Xceed.Wpf.AvalonDock.resources.dll",
+                      "size":  6144,
+                      "sha256":  "5A2D9E14C6197BED00017A8D8054579E72754EC3C91E13DE505F7243916A714E"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/en-AU/ClassicAssist.Launcher.resources.dll",
+                      "size":  6144,
+                      "sha256":  "EE37404E20D64BCFD98BAF35C01A712FD23AA209653DCA4B31A3A890602C5612"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/en-AU/ClassicAssist.Shared.resources.dll",
+                      "size":  47616,
+                      "sha256":  "C5B20E8F2782A1A00D777B20638B67F0DCF9CB31C53B7C98B94129A849767B56"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/en-AU/ClassicAssist.Updater.resources.dll",
+                      "size":  6656,
+                      "sha256":  "328A7465EE644AC674744B52C1CEDC4ACB56442F991DB0A761D09CE48363E7DD"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/en-GB/ClassicAssist.Launcher.resources.dll",
+                      "size":  6144,
+                      "sha256":  "6637DF47664C4D7997E7BBED2457AA878D14C5258EC4AFB761BCBF228F022D10"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/en-GB/ClassicAssist.Shared.resources.dll",
+                      "size":  47616,
+                      "sha256":  "0E4A6BCD14AA72134AA64E2B0079D868F9EA6749EE7AC89F1D78BC569C92A947"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/en-GB/ClassicAssist.Updater.resources.dll",
+                      "size":  6656,
+                      "sha256":  "18AD27374706FC2FA81FA99319A1331ECFE917D212AA962E75AE0080B96B495C"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/es/Xceed.Wpf.AvalonDock.resources.dll",
+                      "size":  6144,
+                      "sha256":  "DABFD3E2AF7017F341F146B65065A44A0F5280A1D614028B6D0804C5ED2FAC37"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Exceptionless.dll",
+                      "size":  1022464,
+                      "sha256":  "FC8A7BE4BB992E3B30AA3735618BA7A29061529E131DF259C23B7FDDC3073B84"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/fr/Xceed.Wpf.AvalonDock.resources.dll",
+                      "size":  6144,
+                      "sha256":  "D0F8AC4626B15DEBDFAB7E1F2D3FB09AD20E53DB304AD8133ED671F9E36F47F6"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/GongSolutions.WPF.DragDrop.dll",
+                      "size":  189312,
+                      "sha256":  "469F272DBE10D924480477D790F1C437C3666040293E1468E8B11ADBB2D3A12E"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Google.Apis.Auth.dll",
+                      "size":  230912,
+                      "sha256":  "4587395389C72DB69C18AB8AB7A194F296B4A47A0C0005C4C4D7F1699CFC2DCC"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Google.Apis.Core.dll",
+                      "size":  84992,
+                      "sha256":  "30016A2DC2125D4326CA29309F1372FE9C6518F8E97DB61BC7E30A694A614BC1"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Google.Apis.dll",
+                      "size":  82944,
+                      "sha256":  "C076564E6E01A12C8CC8DDE47E0CABDC6C7D40CED651B8612AF9BB4043A00F05"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Google.Apis.Drive.v3.dll",
+                      "size":  181248,
+                      "sha256":  "238BC3C96C1548459EBC0BE8B1883C20703B96A8AF6BFCAB399D08F6D150F0FE"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Hardcodet.NotifyIcon.Wpf.dll",
+                      "size":  117760,
+                      "sha256":  "C6F5A071A273706A834BFB0F499B4A76E5247297E94C0DF6CE8217BB074F3329"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/hu/Xceed.Wpf.AvalonDock.resources.dll",
+                      "size":  6144,
+                      "sha256":  "183FFB05E46A699BF540230389E8E62218DFF08A5B25D9F63951A2019B09C32A"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/ICSharpCode.AvalonEdit.dll",
+                      "size":  620032,
+                      "sha256":  "202A4719E4B879DA67445AB50901D80A259F8680B5D16BC0F929E0A6F6FAD199"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/IndexRange.dll",
+                      "size":  11264,
+                      "sha256":  "5CD33B79CCEB34CD4503BEDD0DB4F6A6742536CBBB418149C794CF73076F1016"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/IronPython.dll",
+                      "size":  1815552,
+                      "sha256":  "2D8129B8ECD23441B0D0C4A8A31FF3A22C70D52BFEB8B33D81F9E00015CB2CAB"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/IronPython.Modules.dll",
+                      "size":  800768,
+                      "sha256":  "3781F592A071B0164F5A80E5C646F85919EE37D8994CCAEFBB8B27C4AA40E438"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/IronPython.SQLite.dll",
+                      "size":  636928,
+                      "sha256":  "6EE8E59BCA33FBF4BB3820D4ACDA95603D3F4EAB84CCC373DD32B93E9CC7608F"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/IronPython.Wpf.dll",
+                      "size":  7680,
+                      "sha256":  "491E32DAA841B536463A59F4A2ABCD8DC52D013854741D427E501D388F0FB526"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/it/Xceed.Wpf.AvalonDock.resources.dll",
+                      "size":  6144,
+                      "sha256":  "21D416C022261911AB62BCD70FD7771C6E7F1D0B9C51AF1973E7B2428BD4D481"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/it-IT/ClassicAssist.Launcher.resources.dll",
+                      "size":  6656,
+                      "sha256":  "1841EB45941B0150A7E53E4A3218AC40906C336C6EF5AF3D8A7741C01225FA30"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/it-IT/ClassicAssist.resources.dll",
+                      "size":  51200,
+                      "sha256":  "1441F0915B61256688C6CA770E6686C14B8BE0FF1E6BFC731BB6403801CDDE57"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/it-IT/ClassicAssist.Shared.resources.dll",
+                      "size":  51200,
+                      "sha256":  "D43D834DACED0398049A3AA1A15438D134756480415331056FB80264BFB72B82"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/it-IT/ClassicAssist.Updater.resources.dll",
+                      "size":  6656,
+                      "sha256":  "0818DF38AB3A9FE8AC5EE4D3578B8C957F8D7C15BCF5FCADED3155394C9FA491"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/ja-JP/Xceed.Wpf.AvalonDock.resources.dll",
+                      "size":  6144,
+                      "sha256":  "0FC7639E46A24E54DE972255CC8D732C9E49F9E70602062F534B6145BAB7D6E9"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/ko-KR/ClassicAssist.Launcher.resources.dll",
+                      "size":  6656,
+                      "sha256":  "1CF554350765538689550FD2F4DDF46B4B75FC6C3A3089DEC8DA6C993156F4C9"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/ko-KR/ClassicAssist.resources.dll",
+                      "size":  35840,
+                      "sha256":  "4A9174867B78BF493C11CB9F83E726262777A1BB86FF8C68824BFEF88DB1C5BC"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/ko-KR/ClassicAssist.Shared.resources.dll",
+                      "size":  50176,
+                      "sha256":  "EADB088AE47F98B0E12A69F16E31CD702FF2CE92C4A10CF15CA27F1D39E46157"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/ko-KR/ClassicAssist.Updater.resources.dll",
+                      "size":  7168,
+                      "sha256":  "0B929B128399189E980AE974CFD4469A35EBCEF857666BFA279E693620E2514B"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/LICENSE.txt",
+                      "size":  35149,
+                      "sha256":  "3972DC9744F6499F0F9B2DBF76696F2AE7AD8AF9B23DDE66D6AF86C9DFB36986"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/LiteDB.dll",
+                      "size":  510464,
+                      "sha256":  "C0058A52EB8914C98092525803D0560531F2D3BF5AB0C06C4EBD60DA4518256D"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/MegaApiClient.dll",
+                      "size":  114688,
+                      "sha256":  "DD61B33A20E1B9CF45D62F87796D3E979106D89959335644E9F5613FFFA27ED6"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Microsoft.Bcl.AsyncInterfaces.dll",
+                      "size":  26904,
+                      "sha256":  "80678203BD0203A6594F4E330B22543C0DE5059382BB1C9334B7868B8F31B1BC"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Microsoft.Bcl.HashCode.dll",
+                      "size":  23424,
+                      "sha256":  "76B1260CE747A317E9B514433B89A81B038411FCABDDC6F9C7DBABB0742D8B81"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Microsoft.Dynamic.dll",
+                      "size":  846336,
+                      "sha256":  "00D8E90CBC2D6BEA5AADD15DBBD2B22EFB8EB98054B2DDA655594ADC05E9CE1F"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Microsoft.Expression.Interactions.dll",
+                      "size":  91648,
+                      "sha256":  "F3B14DEFBD05493B8573016B08B86E5B5D53B486B0457FD75F67BF8BFF04BE38"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Microsoft.Extensions.Primitives.dll",
+                      "size":  33288,
+                      "sha256":  "E0E19377694A527C7BF905CF574E96FB6FD1F5676771D5F7F9FE2D8510EBFD60"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Microsoft.Graph.Core.dll",
+                      "size":  176576,
+                      "sha256":  "94C90F27470A89C885630E04436F145ED61225847323F3A61556D8C26A109426"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Microsoft.Graph.dll",
+                      "size":  11253696,
+                      "sha256":  "4A15C725E8A1065BE0E731F51F5273241CE53A1BCB8783A8F5687800C9923F7E"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Microsoft.Identity.Client.dll",
+                      "size":  1646648,
+                      "sha256":  "9178E61A026CF60025C86A41F0682FC6E551C0B791E14F3D02C08A465DD25314"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Microsoft.IdentityModel.Abstractions.dll",
+                      "size":  18976,
+                      "sha256":  "D3265F1CAB1188EBAC29C78E0F114FF3A0B2701C8A2F5442BD4080AFE92519B0"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Microsoft.IdentityModel.JsonWebTokens.dll",
+                      "size":  89520,
+                      "sha256":  "3D480721286F74851CDABB0287090744B775AA9949BA0B8A5D97E82D3C069057"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Microsoft.IdentityModel.Logging.dll",
+                      "size":  34192,
+                      "sha256":  "5506DD9AF1417C03BE3C955A013F97181084858DEBF5333BD79DCBD2DE037CF1"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Microsoft.IdentityModel.Protocols.dll",
+                      "size":  38792,
+                      "sha256":  "4F428D71D128E19CA390A3B98F600F8094BCE4D89FA64A12473BE5AB8B08160B"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll",
+                      "size":  114096,
+                      "sha256":  "751C9E8663CD11FD96A1D5C225097AFF18EC908B4FD27D47ECB4DB3B555F72D2"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Microsoft.IdentityModel.Tokens.dll",
+                      "size":  987520,
+                      "sha256":  "F954A658909A23E3B73786225CBEF964126271514EBD0CCEDC21C9296F226E9D"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Microsoft.Scripting.dll",
+                      "size":  141312,
+                      "sha256":  "F252D43156BDC44D7F7EB76592585360B960608896A2C1B1A0B099AEC5876A1B"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Microsoft.Scripting.Metadata.dll",
+                      "size":  89088,
+                      "sha256":  "4F3D866BEB1A68FBCBA8AF43DF34086BB84CD0E6A64F101349F79EE7433BEF2A"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Microsoft.Xaml.Behaviors.dll",
+                      "size":  146464,
+                      "sha256":  "2EE6A286CD255D180BAC4A5CDB97C5F27DE2BE6B3BEB3451F8D77BC94FA59538"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Newtonsoft.Json.dll",
+                      "size":  711952,
+                      "sha256":  "E1E27AF7B07EEEDF5CE71A9255F0422816A6FC5849A483C6714E1B472044FA9D"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/nl-BE/Xceed.Wpf.AvalonDock.resources.dll",
+                      "size":  6144,
+                      "sha256":  "337C452A286E0FF3C351E3AD31C395B08E6F092403277C3A413FEB460244F4BC"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Octokit.dll",
+                      "size":  1389056,
+                      "sha256":  "35894916C53283A8C25DAF562218F11F67389937884750AB644009281B222605"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/pl-PL/ClassicAssist.Launcher.resources.dll",
+                      "size":  6656,
+                      "sha256":  "A3A5F4A39546443F8B0C41A0A951D0BFEE54FA99C1822D5403DF3C98224B4F2C"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/pl-PL/ClassicAssist.resources.dll",
+                      "size":  54784,
+                      "sha256":  "C856BC99B4C0C028BFC51575D22BC399BE605E57296527FE4EB2A05EBF22A4CC"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/pl-PL/ClassicAssist.Shared.resources.dll",
+                      "size":  47104,
+                      "sha256":  "8D48B3EDE83FA28CBA48E4A8660368C72AA9AC6D0CCFE7DACEE4787C9AB20D88"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/pl-PL/ClassicAssist.Updater.resources.dll",
+                      "size":  6656,
+                      "sha256":  "2332823469FD7F2E7B381EF6E6922193E27BD5C44CF0CC6016F29C01E95BA467"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/PriorityQueue.dll",
+                      "size":  21504,
+                      "sha256":  "E2C936D6342116010EB1882206A7D944247D4AC3B4A0903D304C67B6E65C6468"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/pt-BR/Xceed.Wpf.AvalonDock.resources.dll",
+                      "size":  6144,
+                      "sha256":  "27E5AE6F563A3349B5FBC21DDDB42A1D0FC46A4F201DC1DC67D3AC08623952B3"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Python.Dark.xshd",
+                      "size":  2796,
+                      "sha256":  "19CDC2F6A6C1CF72318FE88298BFA94CC3F8ACB9529903A8C1A9C1D0C104C147"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Python.xshd",
+                      "size":  2581,
+                      "sha256":  "9F0038BC71EC80FE0BDD1D5FB238DB7285DD790DD8C67A7C5E5FCE5F92D27F1E"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/ro/Xceed.Wpf.AvalonDock.resources.dll",
+                      "size":  6144,
+                      "sha256":  "DED27EE0F676FC5A0B74EE9514D3D53998A2CD2E8B01A7C94E5B44CF353B125A"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/ru/Xceed.Wpf.AvalonDock.resources.dll",
+                      "size":  6144,
+                      "sha256":  "0162D603C4BA920391B3ED67E7ACC36576DD9E2EC48FED59C64DC4F222C87A26"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Semver.dll",
+                      "size":  74752,
+                      "sha256":  "8EBF10BA4B3EED7F250A385C549F8CA958710ACBED51E191C96D2EE9203ED82F"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Sentry.dll",
+                      "size":  710144,
+                      "sha256":  "DDE2996DA4197B30820A72B2CBA9C3F8AF501D56A4A845C61A63E70E7F12C6A9"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Sounds/Bike Horn.wav",
+                      "size":  69036,
+                      "sha256":  "61909C11A4F3D06AE41A910A173CD09221068BACD8937175D83FE03FAD371324"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/sv/Xceed.Wpf.AvalonDock.resources.dll",
+                      "size":  6144,
+                      "sha256":  "909D646CACB1D695259E8C4143C5490B72553FE1B2B3AE385183AE3723901737"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.Buffers.dll",
+                      "size":  23856,
+                      "sha256":  "3AF1E07305BED0ABE0CF32D9854E0A7F5F470216ADEE1B87D02350BE09D31B35"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.CodeDom.dll",
+                      "size":  32384,
+                      "sha256":  "D4047CDC0C372B06AFC9CBED39B717FAC18DCED723E5851806A19F1BF42DE1A3"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.Collections.Immutable.dll",
+                      "size":  259360,
+                      "sha256":  "77D705FE51F224D77B25FC06EDE39E2921F08B46A961A027D6EE49A4BB19C127"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.Diagnostics.DiagnosticSource.dll",
+                      "size":  168112,
+                      "sha256":  "19BA42737C1C0500373736968F3D15CB7897CB195049FD5F492E6FE1629DAAAB"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.Drawing.Common.dll",
+                      "size":  50464,
+                      "sha256":  "DAC076CE52EE0DEB108E23F8028A996CED0FB5941FE591EEE4D3F32FF085D89A"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.Formats.Nrbf.dll",
+                      "size":  70960,
+                      "sha256":  "39A8572C4307ACA6553809E32EA1795B477E479599871DEC0DE08D1684E18D40"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.IdentityModel.Tokens.Jwt.dll",
+                      "size":  90000,
+                      "sha256":  "EBECDF4D67610AEFC903CCE1CB636A73F548D0161E792B1908B81D035B5A54CB"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.Memory.Data.dll",
+                      "size":  21880,
+                      "sha256":  "C96801B5F4B0A69186B780FC325BC26C4437F72611EB2D5A14083E776C343DED"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.Memory.dll",
+                      "size":  145192,
+                      "sha256":  "B8FE216AFF0F6D162F8EEFE7BE1712162B7D8199E20CE2E70FFAC36C7CE20A4C"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.Net.Http.WinHttpHandler.dll",
+                      "size":  136336,
+                      "sha256":  "FFB06057E917FA43C83227F483630D19BDF2A2E18C651AAB8E7BDA8479693727"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.Numerics.Vectors.dll",
+                      "size":  110344,
+                      "sha256":  "22C84BE385FE8BA6D0E0138952748F28D781FCE36078B5A7AED91A6104BCD99B"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.Reflection.Metadata.dll",
+                      "size":  511240,
+                      "sha256":  "8FC17840E7B7DB173E84FC6C7DAAF92441069B83A07B2CB054599E7DD36AB86B"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.Resources.Extensions.dll",
+                      "size":  112432,
+                      "sha256":  "13EFBC7CB15B32F29BCB007D466D0E62A30E1AFAC1994B17FDFBD61BA47B94FB"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.Runtime.CompilerServices.Unsafe.dll",
+                      "size":  19224,
+                      "sha256":  "2D6F419D641682D8EFC4A40E850D2E85DE519D6823B93DAF2AEEE63206D4E32D"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.Text.Encodings.Web.dll",
+                      "size":  78976,
+                      "sha256":  "C792BFE3F43C894E20339252D159A96A20CCC6E13322B2D382570FF97939E501"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.Text.Json.dll",
+                      "size":  582832,
+                      "sha256":  "090A9E3B9591C05BD1DF36992FDD8D4EABD4FC2A6F2D08490CA0D410AFF52E5A"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.Threading.Tasks.Extensions.dll",
+                      "size":  25984,
+                      "sha256":  "4F81FFD0DC7204DB75AFC35EA4291769B07C440592F28894260EEA76626A23C6"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.ValueTuple.dll",
+                      "size":  25232,
+                      "sha256":  "E905D102585B22C6DF04F219AF5CBDBFA7BC165979E9788B62DF6DCC165E10F4"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/System.Windows.Interactivity.dll",
+                      "size":  39936,
+                      "sha256":  "4AACE8C8A330AE8429CD8CC1B6804076D3A9FFD633470F91FD36BDD25BB57876"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Trinet.Core.IO.Ntfs.dll",
+                      "size":  19456,
+                      "sha256":  "2C06CD4FA6350DD4E5644E6931F76A8F442ED922EEAF391999C4D8058CD65A0A"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/VirtualizingWrapPanel.dll",
+                      "size":  55808,
+                      "sha256":  "804266C529CE019707CE7DACAA1F6B25209485CB05DB8472D070E6B8A5A6B6E5"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/WebDav.Client.dll",
+                      "size":  65024,
+                      "sha256":  "3B2E5FC85D3478FA49D81597039AB97D7DF159976702ABC2F12FA668002562A3"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Xceed.Wpf.AvalonDock.dll",
+                      "size":  455680,
+                      "sha256":  "58E6BD9C9CA5A74B07D0B7FBA334D9DFDBB2C69E5D5FF15D00BA50C92E997845"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Xceed.Wpf.AvalonDock.Themes.Aero.dll",
+                      "size":  87040,
+                      "sha256":  "E88D694254438EDE011B3C332AD8CE8A81199082EE606B60770FB0AA5D9940F3"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Xceed.Wpf.AvalonDock.Themes.Metro.dll",
+                      "size":  79360,
+                      "sha256":  "10D363BED03B459B2C0D2EE9A6B5B703A6542B1D52538F1A27922BEC115086DE"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Xceed.Wpf.AvalonDock.Themes.VS2010.dll",
+                      "size":  84480,
+                      "sha256":  "0A2C23A7C30C0F018CE68A08DDA65853FB62F096F2073ED3E55175D335265170"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/Xceed.Wpf.Toolkit.dll",
+                      "size":  1238528,
+                      "sha256":  "0AC3B6FCB047A196B74C441BE31D7D1C9EDBE8C80750F3D654065B47D9CDA01A"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/__init__.py",
+                      "size":  12531,
+                      "sha256":  "A4A086058484EA655A2247C08B67D6CD0677717EE9709A7C6BA5A5503A528938"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/__main__.py",
+                      "size":  680,
+                      "sha256":  "8C9E457307BAB5B5F1A92B94C513B7B9E978E2D1CFE77BD549CA2396EB347013"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/third_party/__init__.py",
+                      "size":  0,
+                      "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/third_party/yapf_diff/__init__.py",
+                      "size":  0,
+                      "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/third_party/yapf_diff/LICENSE",
+                      "size":  12263,
+                      "sha256":  "F72B120D1385408E9E380ACC020756EB6BA1B461D66C328EA67327BA08D7DCFD"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/third_party/yapf_diff/yapf_diff.py",
+                      "size":  4800,
+                      "sha256":  "75F722E08477D9A4ED24843C0348E2AA5472A3EA29B55C79A7FCA60A5A98DA78"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/__init__.py",
+                      "size":  596,
+                      "sha256":  "69B06A86AA8F3F5D232BAA4D084B795435597D82B4BB47D0BA04E9D800B42B89"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/blank_line_calculator.py",
+                      "size":  6335,
+                      "sha256":  "0F25698D0B258B249C1969316A43EA4071981B8ED2374DB9D0387B84E4DE1192"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/comment_splicer.py",
+                      "size":  15254,
+                      "sha256":  "506C98111B385590749F99F9B5BBACF0DA1AE2A358FC2F19192C0464A8A641AF"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/continuation_splicer.py",
+                      "size":  1776,
+                      "sha256":  "E7F369CE7F7C48B212AA8A47DA10777524C10D556CFE2B8264177E3494CD38A7"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/errors.py",
+                      "size":  1482,
+                      "sha256":  "91097545FDA41ACC9C75EB0693D724F43453901D1E2FAE59D9996474DC4568DB"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/file_resources.py",
+                      "size":  9637,
+                      "sha256":  "A489EC6AB9F102DC7ED7DB9BC4D07DCA53340665A4B02F1FC3B5F759C59F31DE"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/format_decision_state.py",
+                      "size":  47987,
+                      "sha256":  "652843C15E1908CE29B24F3185B994AF0352778177B9478220DD699DB5F03194"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/format_token.py",
+                      "size":  10875,
+                      "sha256":  "0BCDABC0557D6742D41EA7191FDF6322937500D409FCABFE599C041B56D75C26"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/identify_container.py",
+                      "size":  2317,
+                      "sha256":  "0D029E8623CF2F43673A47AE0C1C2A83B6D2D04754FC50D1112CDB8F60B7E5C2"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/line_joiner.py",
+                      "size":  3916,
+                      "sha256":  "1D1FE35508D1DEC5FB9363DC27F77C71215FD9C84A396D7E8167F68B179961C6"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/logical_line.py",
+                      "size":  25719,
+                      "sha256":  "30F9CF9E22AA8CA261894F9520C199E879C94CD247949D9F217805B87731376A"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/object_state.py",
+                      "size":  8122,
+                      "sha256":  "F743B6859C825B1F1296C912B0A7078AE40101AB6A4AB564C16559E6D7B41EFF"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/py3compat.py",
+                      "size":  4270,
+                      "sha256":  "AFE62328E8FC64BB21D5AE35704E51644167419E3C08498720B8B0C66CECF833"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/pytree_unwrapper.py",
+                      "size":  14748,
+                      "sha256":  "C045F27945692CBD1686EA250F03E11FDED9C5A812A91BEDEC0FEFB5339A99E2"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/pytree_utils.py",
+                      "size":  10934,
+                      "sha256":  "BCB1C0AA7E4AFC8F509BEF5E48BAEEEBA5A253159EB0AC324F5FA76C9E7D20F9"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/pytree_visitor.py",
+                      "size":  4529,
+                      "sha256":  "E24E2EBAB9B08141F688513CA2831014A6F93BAB454270338BCF0888AF960058"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/reformatter.py",
+                      "size":  28203,
+                      "sha256":  "0BC3D2C98F829F2678ACA6F507956D78F7C8C36FD20B4A23CB773CF91EA2E8C5"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/split_penalty.py",
+                      "size":  24467,
+                      "sha256":  "B5E98F939C1535A0152F3971CC76D6AC8B9CB8F999095A9581EA515A22CB6912"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/style.py",
+                      "size":  31890,
+                      "sha256":  "E13475507BD39D45BCE29231D6AAD0D877B328CC1D6B160BA198716D54DCB27B"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/subtype_assigner.py",
+                      "size":  19045,
+                      "sha256":  "3967E2A99F4970CFD30AC6F5E0685E003C974BCD275785F55559D2DCD16EF529"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/subtypes.py",
+                      "size":  1144,
+                      "sha256":  "039BE1DC303079E12EEECD07965DBB00182D542526A3D43FCABA1077E337F55C"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/unwrapped_line.py",
+                      "size":  25887,
+                      "sha256":  "E4AD845971A7809B7768C62D40C4C5F67AB3BF1A2C9698630E69688ECC68F015"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/verifier.py",
+                      "size":  3042,
+                      "sha256":  "A93E6394CD63F7A8DE57B630A5D09CCCA5FCBCA9B9D48E354C4D6690B5FC7649"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/yapf/yapflib/yapf_api.py",
+                      "size":  11878,
+                      "sha256":  "81B59CFD008C594939133A6F70BD811187B9BF0A7EDA2B6EE16C851A8252FB29"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/zh/ClassicAssist.Launcher.resources.dll",
+                      "size":  6144,
+                      "sha256":  "FA213D5C08F93A7BF88AD8E789F133DB830200AE8BC0AB5E470A2E3417649800"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/zh/ClassicAssist.Shared.resources.dll",
+                      "size":  43520,
+                      "sha256":  "AC626C075C77044A97BF986581BB1F566DD157360D92C87BE74598284C002FBF"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/zh/ClassicAssist.Updater.resources.dll",
+                      "size":  5632,
+                      "sha256":  "55580DE032CE4840E427928CD2A84D6BBB44DA6E4DBF46AF4368EF3303BDD1EF"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/zh-Hans/Xceed.Wpf.AvalonDock.resources.dll",
+                      "size":  6144,
+                      "sha256":  "62BB29F3D8E124ACF190E0BFD5D2B1767DD3B9D7C7FAA948ABBDA851907077BB"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/zlib32.dll",
+                      "size":  57344,
+                      "sha256":  "B1720D0F5100DB38DA7BAEA9C0C6E17322C14F465783DCAD84377E3EA1D14106"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/zlib64.dll",
+                      "size":  74240,
+                      "sha256":  "1231361C822E0CA31D51FB16F07035FC134EB7CEBFBBB420C120A7109EBF5556"
                   },
                   {
                       "path":  "FAudio.dll",

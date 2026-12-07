@@ -32,8 +32,23 @@ scarica questa versione, e da li' in poi ti basta il pulsante nel client.
 ## Avvio
 
 - `Avvia - Assistant interno.bat` → client con l'assistant integrato (`-assist`, `-pyedit`).
-- `Avvia - ClassicAssist.bat` → client con ClassicAssist come plugin: metti il percorso di
-  `ClassicAssist.dll` in `settings.json` → `"plugins": ["C:\\...\\ClassicAssist.dll"]`.
+- `Avvia - ClassicAssist.bat` → client con ClassicAssist come plugin. Non c'e' nulla da configurare:
+  l'assistant arriva con il client (vedi sotto).
+
+## ClassicAssist incluso (Effy Assist)
+
+Il client scarica e aggiorna anche l'assistant, nella cartella `Data\Plugins\ClassicAssist`:
+basta premere **Aggiorna EffyUO** e poi avviare con `Avvia - ClassicAssist.bat`.
+
+- Viene usato da solo quando in `settings.json` la lista `"plugins"` e' vuota (o punta a un file
+  che non esiste). Se hai gia' un tuo ClassicAssist configurato li', continua a essere usato quello.
+- Profili, macro, hotkey e password restano nella cartella dell'assistant e **non vengono mai
+  toccati dagli aggiornamenti**.
+- I profili vengono salvati in modo sicuro: se un file si rovina (client chiuso durante il
+  salvataggio) l'assistant ripristina la copia precedente (`nome.json.bak`) invece di non partire.
+- Nuova interfaccia: barra laterale con icone, stato della connessione e delle macro, barra di stato.
+- E' un fork di [ClassicAssist](https://github.com/Reetus/ClassicAssist) (licenza GPLv3, testo in
+  `Data\Plugins\ClassicAssist\LICENSE.txt`); sorgente del fork: <https://github.com/Gothoth95/LvX>.
 
 ## Opzioni → Effy
 
@@ -61,6 +76,7 @@ scarica questa versione, e da li' in poi ti basta il pulsante nel client.
 ## Struttura
 
 - `client/` – i file del client (pubblicati così come sono, controllati con SHA256)
+- `client/Data/Plugins/ClassicAssist/` – l'assistant incluso (senza profili ne' dati personali)
 - `manifest.json` – elenco dei file con dimensione e hash, letto dall'updater
 - `updater/` – `Aggiorna EffyUO.bat` e `updater.ps1`, solo per chi aggiorna da una versione vecchia
 - `tools/` – script per pubblicare una nuova versione (`publish.ps1`, `make-manifest.ps1/.py`)

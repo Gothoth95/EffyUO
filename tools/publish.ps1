@@ -52,7 +52,8 @@ foreach ($rel in $new.Keys) {
 $removed = 0
 Get-ChildItem -LiteralPath $client -Recurse -File | ForEach-Object {
     $rel = $_.FullName.Substring($client.Length + 1)
-    if (-not $new.ContainsKey($rel) -and $keep -notcontains $rel) {
+    # Data\Plugins holds the bundled ClassicAssist, published separately: never removed here.
+    if (-not $new.ContainsKey($rel) -and $keep -notcontains $rel -and $rel -notlike "Data\Plugins\*") {
         Remove-Item -LiteralPath $_.FullName -Force
         $removed++
     }
