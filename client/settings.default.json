@@ -34,7 +34,7 @@
   "maps_layouts": null,
   "encryption": 0,
   "plugins": [],
-  "internal_assistant": true,
+  "internal_assistant": false,
   "files_override": null,
   "release_debug_api_url": "",
   "release_debug_local_version": "",

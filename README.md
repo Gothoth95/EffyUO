@@ -1,7 +1,7 @@
 # EffyUO
 
-Client Ultima Online (Dust765/ClassicUO) per **UODreams** con assistant integrato
-(macro Python stile ClassicAssist, hotkey, agenti, PvP) e possibilità di usare ClassicAssist come plugin.
+Client Ultima Online (Dust765/ClassicUO) per **UODreams** con l'assistant
+**Effy Assist** (fork di ClassicAssist: macro, hotkey, agenti, PvP) incluso e aggiornato insieme al client.
 
 ## Installazione (solo la prima volta)
 
@@ -31,9 +31,11 @@ scarica questa versione, e da li' in poi ti basta il pulsante nel client.
 
 ## Avvio
 
-- `Avvia - Assistant interno.bat` → client con l'assistant integrato (`-assist`, `-pyedit`).
-- `Avvia - ClassicAssist.bat` → client con ClassicAssist come plugin. Non c'e' nulla da configurare:
+- `Avvia - ClassicAssist.bat` → client con l'assistant. Non c'e' nulla da configurare:
   l'assistant arriva con il client (vedi sotto).
+
+Il vecchio assistant interno (`-assist`, `-pyedit`, macro Python del client) e' stato tolto:
+se ti e' rimasto `Avvia - Assistant interno.bat`, puoi cancellarlo.
 
 ## ClassicAssist incluso (Effy Assist)
 
@@ -46,7 +48,9 @@ basta premere **Aggiorna EffyUO** e poi avviare con `Avvia - ClassicAssist.bat`.
   toccati dagli aggiornamenti**.
 - I profili vengono salvati in modo sicuro: se un file si rovina (client chiuso durante il
   salvataggio) l'assistant ripristina la copia precedente (`nome.json.bak`) invece di non partire.
-- Nuova interfaccia: barra laterale con icone, stato della connessione e delle macro, barra di stato.
+- Nuova interfaccia: sezioni in una barra in alto, pagine a schede con interruttori, tema scuro
+  con accento verde acqua, stato della connessione e delle macro sempre visibile.
+- Ricerche di oggetti piu' veloci (macro, autoloot, organizer, scavenger).
 - E' un fork di [ClassicAssist](https://github.com/Reetus/ClassicAssist) (licenza GPLv3, testo in
   `Data\Plugins\ClassicAssist\LICENSE.txt`); sorgente del fork: <https://github.com/Gothoth95/LvX>.
 
@@ -54,7 +58,7 @@ basta premere **Aggiorna EffyUO** e poi avviare con `Avvia - ClassicAssist.bat`.
 
 - **Timer personalizzati** – crei i tuoi timer con nome, durata, grafica e forma
   (circolare, barra orizzontale o barra verticale). Partono da un testo del journal, usando un
-  oggetto, con `-timer <nome>` o dalle macro (`StartTimerGump`, `StopTimerGump`, `TimerGumpRemaining`).
+  oggetto oppure con `-timer <nome>`.
   Finestra di gestione: pulsante *Gestisci timer* oppure `-timers`.
 - **Barre della vita** – larghezza e altezza delle barre personalizzate.
 - **Name plates** – barra della vita dentro il name plate, larghezza e altezza regolabili,
@@ -67,6 +71,8 @@ basta premere **Aggiorna EffyUO** e poi avviare con `Avvia - ClassicAssist.bat`.
 
 ### Tolto in questa versione
 
+- Assistant interno del client e macro Python del client (resta Effy Assist).
+- Scritte *Support Dust765*, *Website* e *Join Dust765 Discord* nella schermata di login.
 - Timer fissi di Enchanted Apple e Heal Potion (sostituiti dai timer personalizzati).
 - Corpse Skin e Hit Lower Attack/Defense sui nemici.
 - Barra Dismount Prevention sotto il player.

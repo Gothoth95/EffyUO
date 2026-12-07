@@ -12,7 +12,7 @@ param(
 $ErrorActionPreference = "Stop"
 $root = Split-Path -Parent $PSScriptRoot
 $client = Join-Path $root "client"
-$keep = @("Avvia - Assistant interno.bat", "Avvia - ClassicAssist.bat", "settings.default.json")
+$keep = @("Avvia - ClassicAssist.bat", "settings.default.json")
 
 function Wanted([string]$rel) {
     if ($rel -like "*.pdb") { return $false }
