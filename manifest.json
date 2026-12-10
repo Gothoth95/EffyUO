@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.10-1940",
-    "message":  "Timer personalizzati che partono da una spell (con icona); fix crash all\u0027apertura delle mappe",
+    "version":  "2026.12.10-2153",
+    "message":  "Effy Assist: aggiunto ClassicAssist.Launcher.exe",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -76,6 +76,16 @@
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.dll",
                       "size":  2641920,
                       "sha256":  "BC4BC49CA1A2164A9BED362A28A2A4A07DAD6C755619C0A25909B26F1E6BAF29"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/ClassicAssist.Launcher.exe",
+                      "size":  512512,
+                      "sha256":  "DAC56896B0D12DB0B3653BEA3E7A06533A3DDBC68121E42BC3E1D66872178B6B"
+                  },
+                  {
+                      "path":  "Data/Plugins/ClassicAssist/ClassicAssist.Launcher.exe.config",
+                      "size":  830,
+                      "sha256":  "38359D9232A3989AD40AEE822DAF6F8BB2F9E0EA76BEE97D10C154306FD28384"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.Shared.dll",
