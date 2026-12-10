@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.09-1902",
-    "message":  "Barre vita automatiche (friends e target) con grandezza regolabile; target da Effy Assist; script solo Python",
+    "version":  "2026.12.10-1940",
+    "message":  "Timer personalizzati che partono da una spell (con icona); fix crash all\u0027apertura delle mappe",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -10,7 +10,7 @@
                   {
                       "path":  "ClassicUO.Assets.dll",
                       "size":  113152,
-                      "sha256":  "D430A8312B424EEF72CE704156CFC16F3F165B14345D8DA051160A32F41CE8EB"
+                      "sha256":  "55391AB224B6855DEF992E6FE834F7CB948BAA6EA43E04AD768B4BD81FD6E55B"
                   },
                   {
                       "path":  "ClassicUO.IO.dll",
@@ -34,8 +34,8 @@
                   },
                   {
                       "path":  "cuo.dll",
-                      "size":  4816896,
-                      "sha256":  "4A41F6B64EBF81505CC221B08FEFE21A289672F07EC43AEE43B4D98142186B63"
+                      "size":  4823552,
+                      "sha256":  "B49194217C7FCA25D4D82532AAA2F345BE6BAB4C14DD340395F8AAAAF09D80C7"
                   },
                   {
                       "path":  "cuo.exe",
