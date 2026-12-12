@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.10-2153",
-    "message":  "Effy Assist: aggiunto ClassicAssist.Launcher.exe",
+    "version":  "2026.12.12-2034",
+    "message":  "Effy Assist: combo a blocchi; client: percorsi lunghi, corsa bloccata da nascosti",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
                   },
                   {
                       "path":  "cuo.dll",
-                      "size":  4823552,
-                      "sha256":  "B49194217C7FCA25D4D82532AAA2F345BE6BAB4C14DD340395F8AAAAF09D80C7"
+                      "size":  4849152,
+                      "sha256":  "76DAEDB482F089D53862E22528F41E7029BFEC85301E09AF3474070B83F56BAB"
                   },
                   {
                       "path":  "cuo.exe",
@@ -70,12 +70,12 @@
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.Controls.dll",
                       "size":  72192,
-                      "sha256":  "46E4F1493845D4BACBBBD47D6283D2ABE83A6E7786E00FCB8C6A1EE2AD5276D5"
+                      "sha256":  "63562DC930868DB04099CC1AB50473B00F0B8E4A347727DEA101F2853D4072A5"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.dll",
-                      "size":  2641920,
-                      "sha256":  "BC4BC49CA1A2164A9BED362A28A2A4A07DAD6C755619C0A25909B26F1E6BAF29"
+                      "size":  2782208,
+                      "sha256":  "AD6652D15AE375C5F816604873E49DC2F0B400B5D315A57F31ECC0941CD52B35"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.Launcher.exe",
@@ -90,7 +90,7 @@
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.Shared.dll",
                       "size":  275968,
-                      "sha256":  "F15B4E1CBF40A1F8A2145AC1E3E65264A90793630393265672AB1D9D006F0521"
+                      "sha256":  "45D7A231C6723CF2E248BCA5EDE9275B37D4D74EA3E0E262711940122F401AE6"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/classicassist_api.py",
@@ -115,12 +115,12 @@
                   {
                       "path":  "Data/Plugins/ClassicAssist/cs/ClassicAssist.resources.dll",
                       "size":  39424,
-                      "sha256":  "342BE32026A2E7560DCCB5867CB53C1E69BEFF332CF0F4CEF0059922F44DC369"
+                      "sha256":  "B2ADA6C575EFB420464570468B97DFF8270D0A7A0C8D793A5F800887FC277B31"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/cs/ClassicAssist.Shared.resources.dll",
                       "size":  46080,
-                      "sha256":  "499D586F3B0D52EFB121E38C7667D52C2337627C17B766DD27091F9E5E6FDA5B"
+                      "sha256":  "DD95B3BE16507C8B6FE61F14016760E09CF0EADE5B1C7C084C1542E81F9571E9"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/cs/ClassicAssist.Updater.resources.dll",
@@ -225,7 +225,7 @@
                   {
                       "path":  "Data/Plugins/ClassicAssist/en-AU/ClassicAssist.Shared.resources.dll",
                       "size":  47616,
-                      "sha256":  "53388D83E1B18C74C1D100C164F8E8047AC6037EFE73DF795938A345F47B4E32"
+                      "sha256":  "13E1C69AF7C9A53695EADDECA4D0B1723A2E78361B59F4D649B2E93265C3848A"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/en-AU/ClassicAssist.Updater.resources.dll",
@@ -240,7 +240,7 @@
                   {
                       "path":  "Data/Plugins/ClassicAssist/en-GB/ClassicAssist.Shared.resources.dll",
                       "size":  47616,
-                      "sha256":  "D2B211C7857348263D3EABF2ED756D58E0D5553F3DF7EAF2562FE9C50F744A1C"
+                      "sha256":  "3334423F1F8E89B7AD0D1B97956DAD9470088ACB613A9345C738C685DE241E6E"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/en-GB/ClassicAssist.Updater.resources.dll",
@@ -339,13 +339,13 @@
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/it-IT/ClassicAssist.resources.dll",
-                      "size":  51200,
-                      "sha256":  "852ACB7B1E1505AC3E5A619348C1CFA7198B9DCDD12824D380ADC77D7447D62F"
+                      "size":  51712,
+                      "sha256":  "3B8365232FB0BB6FFA40DEAA9386932A982D151BAC3D3D446E30C3CDCE9DA6CF"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/it-IT/ClassicAssist.Shared.resources.dll",
                       "size":  51200,
-                      "sha256":  "660C37A2454BC582A703E9B35E77D468107902223E20B940720D4E5BCDDE497F"
+                      "sha256":  "46743F2036133C1B554197163F39399B922E504D7590D610DA7AE30044CFB358"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/it-IT/ClassicAssist.Updater.resources.dll",
@@ -365,12 +365,12 @@
                   {
                       "path":  "Data/Plugins/ClassicAssist/ko-KR/ClassicAssist.resources.dll",
                       "size":  35840,
-                      "sha256":  "3DE640CCD55E2790BA36AEC86F5BCD299BA6F1F6DE17BA00266304301E358E49"
+                      "sha256":  "E5F861090E876E978D5463D6132E22B27A3C4806FDC53E6EAD31AC37EC5B584B"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ko-KR/ClassicAssist.Shared.resources.dll",
                       "size":  50176,
-                      "sha256":  "919368F16BB316B3F32263978BB6D681AAF9E0F58F47DC71622858F145622E35"
+                      "sha256":  "2E88753A08406B570BCCAA3FBF3BB2DD52E0B89171421121FD2B8D0C8D92816B"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ko-KR/ClassicAssist.Updater.resources.dll",
@@ -500,12 +500,12 @@
                   {
                       "path":  "Data/Plugins/ClassicAssist/pl-PL/ClassicAssist.resources.dll",
                       "size":  54784,
-                      "sha256":  "B05A652A7BF31817FEA47093ABDC3F3905A52BAAEA1FD6DE890E69B3BDB15ED7"
+                      "sha256":  "680E50E753A0B153B47B2DB54811B646E1C48EA7425D059EF81D8F6655A3CC7F"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/pl-PL/ClassicAssist.Shared.resources.dll",
                       "size":  47104,
-                      "sha256":  "5536A7B8A990FECA3C6C40270200B46F1B6846A7D06165E6936000D14853B641"
+                      "sha256":  "75E70D48756BCDAF375B3123A314D597DEF7FA8219FCB0451F2F628DE213D155"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/pl-PL/ClassicAssist.Updater.resources.dll",
@@ -855,7 +855,7 @@
                   {
                       "path":  "Data/Plugins/ClassicAssist/zh/ClassicAssist.Shared.resources.dll",
                       "size":  43520,
-                      "sha256":  "37D21D8388F6770D9B15A0482DF9917B01CBD654F73D2F1284CC8C9ADF8AF38D"
+                      "sha256":  "CDE1C1FC7074F1C1FFC0ADC9E7A8C6491E1AAC0AF6181EE28B6678631CD1991F"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/zh/ClassicAssist.Updater.resources.dll",
