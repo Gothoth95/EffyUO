@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.12-2034",
-    "message":  "Effy Assist: combo a blocchi; client: percorsi lunghi, corsa bloccata da nascosti",
+    "version":  "2026.12.12-2247",
+    "message":  "Effy Assist: preset Sampire e Bolas, fix crash scrivendo gli script; client: fix crash barra contatori fuori schermo",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -19,8 +19,8 @@
                   },
                   {
                       "path":  "ClassicUO.Renderer.dll",
-                      "size":  215552,
-                      "sha256":  "25701CB1E71A6F09334954D38FA10024BA0F3DA1F789434C48761F5CB9AE187E"
+                      "size":  216064,
+                      "sha256":  "6F2DE6ABD3B8F096926A3085CA392E6D1391A465FCB7459C32C8FE840F34DD98"
                   },
                   {
                       "path":  "ClassicUO.Utility.dll",
@@ -35,7 +35,7 @@
                   {
                       "path":  "cuo.dll",
                       "size":  4849152,
-                      "sha256":  "76DAEDB482F089D53862E22528F41E7029BFEC85301E09AF3474070B83F56BAB"
+                      "sha256":  "6FE64397388EDA4CFF4929F85AC753D644B20A400E27AC2B0980998085C826FF"
                   },
                   {
                       "path":  "cuo.exe",
@@ -74,8 +74,8 @@
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.dll",
-                      "size":  2782208,
-                      "sha256":  "AD6652D15AE375C5F816604873E49DC2F0B400B5D315A57F31ECC0941CD52B35"
+                      "size":  2794496,
+                      "sha256":  "E56A76DAFD3AEF95F0EA5A44365140130F9EDDB15AE596AB351E21CCF0D83219"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.Launcher.exe",
