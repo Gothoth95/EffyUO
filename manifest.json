@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.12-2247",
-    "message":  "Effy Assist: preset Sampire e Bolas, fix crash scrivendo gli script; client: fix crash barra contatori fuori schermo",
+    "version":  "2026.12.13-0057",
+    "message":  "Effy Assist: combo creator ridisegnato, preset Bolas e Weaken, esito bolas e controllo journal sugli oggetti",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -74,8 +74,8 @@
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.dll",
-                      "size":  2794496,
-                      "sha256":  "E56A76DAFD3AEF95F0EA5A44365140130F9EDDB15AE596AB351E21CCF0D83219"
+                      "size":  2818048,
+                      "sha256":  "19FA35DD6FFEF8CEC3E23339D3C920E5469262521459DD4A958C5E19C4472D7B"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.Launcher.exe",
