@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.13-1814",
-    "message":  "Client: timer automatici da buff e debuff (durata dal server, spariscono con l\u0027effetto) e nuova finestra dei timer piu\u0027 semplice",
+    "version":  "2026.12.13-1835",
+    "message":  "Client: i timer con piu\u0027 oggetti mostrano l\u0027immagine di quello usato; scelta del tipo di messaggio del journal (sistema, sopra di me, cast, party, gilda)",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
                   },
                   {
                       "path":  "cuo.dll",
-                      "size":  4914688,
-                      "sha256":  "4C5F14C90D5ED2DFA1C2FDFFEBA936B75EC28861D2643239FE67390994E1D117"
+                      "size":  4918272,
+                      "sha256":  "2245D7F3DB1759F21A9F16F5F47F145C4D0CE5BBBD154291B612BC0C3C1B5FBA"
                   },
                   {
                       "path":  "cuo.exe",
