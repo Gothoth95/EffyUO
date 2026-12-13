@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.13-1700",
-    "message":  "Client: timer in fila sotto il personaggio o dove li metti tu, avvio quando l\u0027oggetto scompare dallo zaino, piu\u0027 oggetti per lo stesso timer",
+    "version":  "2026.12.13-1731",
+    "message":  "Client: i timer in fila sotto il personaggio restano fermi mentre cammini; nuovo campo per togliere un timer con un testo del journal",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
                   },
                   {
                       "path":  "cuo.dll",
-                      "size":  4895232,
-                      "sha256":  "004778FDDC2BF4D9E8BB7DDDA541C8BA36B3F3EC313FEAAC959861DF65DD1191"
+                      "size":  4896256,
+                      "sha256":  "E43E044D95D5D91F9B465F3A848D7DD0F3AA79EF293545762DD323658ABF944F"
                   },
                   {
                       "path":  "cuo.exe",
