@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.13-1835",
-    "message":  "Client: i timer con piu\u0027 oggetti mostrano l\u0027immagine di quello usato; scelta del tipo di messaggio del journal (sistema, sopra di me, cast, party, gilda)",
+    "version":  "2026.12.13-1920",
+    "message":  "Client: corrette le coordinate delle Nest lette dalle mappe di Ter Mur",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
                   },
                   {
                       "path":  "cuo.dll",
-                      "size":  4918272,
-                      "sha256":  "2245D7F3DB1759F21A9F16F5F47F145C4D0CE5BBBD154291B612BC0C3C1B5FBA"
+                      "size":  4918784,
+                      "sha256":  "B3032208D74276229D1B96E3A1957C8376ED38A81FA6F7E15862E4E536224C28"
                   },
                   {
                       "path":  "cuo.exe",
