@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.13-0229",
-    "message":  "Client: Alt+clic per scegliere e spostare tanti oggetti nella griglia, contorni colorati per rarita\u0027 (-griglia); Effy Assist: le combo a cavallo non si bloccano piu\u0027 cambiando pet",
+    "version":  "2026.12.13-1700",
+    "message":  "Client: timer in fila sotto il personaggio o dove li metti tu, avvio quando l\u0027oggetto scompare dallo zaino, piu\u0027 oggetti per lo stesso timer",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
                   },
                   {
                       "path":  "cuo.dll",
-                      "size":  4882944,
-                      "sha256":  "0936CB989E5F27E5C70FA11B84D8DFE5EC5DE2A928806141BBC2ABAE5A2F9147"
+                      "size":  4895232,
+                      "sha256":  "004778FDDC2BF4D9E8BB7DDDA541C8BA36B3F3EC313FEAAC959861DF65DD1191"
                   },
                   {
                       "path":  "cuo.exe",
