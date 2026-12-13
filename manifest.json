@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.13-2040",
-    "message":  "Client: posizione libera o in fila per ogni timer, Options con nuovo stile e ricerca",
+    "version":  "2026.12.13-2133",
+    "message":  "Effy Assist: nuovo Autoloot, proprieta\u0027 da scrivere o copiare da un oggetto, regole pronte e prova sugli oggetti",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -74,8 +74,8 @@
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.dll",
-                      "size":  2824704,
-                      "sha256":  "F2E5BD4FABE0718C0DF4F12A24E2918ACCDD1F51AF15B29CDA35AB6CE8CF3507"
+                      "size":  2887168,
+                      "sha256":  "22E31E19F4975AC95CD05CF9FB69FD00EEB9E3A9500BA0FFABF4CA04A2C279A3"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.Launcher.exe",
