@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.13-1920",
-    "message":  "Client: corrette le coordinate delle Nest lette dalle mappe di Ter Mur",
+    "version":  "2026.12.13-2040",
+    "message":  "Client: posizione libera o in fila per ogni timer, Options con nuovo stile e ricerca",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
                   },
                   {
                       "path":  "cuo.dll",
-                      "size":  4918784,
-                      "sha256":  "B3032208D74276229D1B96E3A1957C8376ED38A81FA6F7E15862E4E536224C28"
+                      "size":  4935680,
+                      "sha256":  "20856789201E7DF96E9828845702AABAB02FAD98AC476293670845297B30C2A7"
                   },
                   {
                       "path":  "cuo.exe",
