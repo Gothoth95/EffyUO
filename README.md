@@ -60,6 +60,7 @@ basta premere **Aggiorna EffyUO** e poi avviare con `Avvia - ClassicAssist.bat`.
   (circolare, barra orizzontale o barra verticale). Partono da un testo del journal, usando un
   oggetto oppure con `-timer <nome>`.
   Finestra di gestione: pulsante *Gestisci timer* oppure `-timers`.
+  Puoi legare un timer a un **buff o debuff**: parte da solo con la durata del server e sparisce quando l'effetto finisce.
 - **Barre della vita** – larghezza e altezza delle barre personalizzate.
 - **Name plates** – barra della vita dentro il name plate, larghezza e altezza regolabili,
   *solo barra* (senza nome), linea della vita, sfondo e opacita', e scelta delle **notoriety**

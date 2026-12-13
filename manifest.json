@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.13-1731",
-    "message":  "Client: i timer in fila sotto il personaggio restano fermi mentre cammini; nuovo campo per togliere un timer con un testo del journal",
+    "version":  "2026.12.13-1814",
+    "message":  "Client: timer automatici da buff e debuff (durata dal server, spariscono con l\u0027effetto) e nuova finestra dei timer piu\u0027 semplice",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
                   },
                   {
                       "path":  "cuo.dll",
-                      "size":  4896256,
-                      "sha256":  "E43E044D95D5D91F9B465F3A848D7DD0F3AA79EF293545762DD323658ABF944F"
+                      "size":  4914688,
+                      "sha256":  "4C5F14C90D5ED2DFA1C2FDFFEBA936B75EC28861D2643239FE67390994E1D117"
                   },
                   {
                       "path":  "cuo.exe",
