@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.13-0057",
-    "message":  "Effy Assist: combo creator ridisegnato, preset Bolas e Weaken, esito bolas e controllo journal sugli oggetti",
+    "version":  "2026.12.13-0229",
+    "message":  "Client: Alt+clic per scegliere e spostare tanti oggetti nella griglia, contorni colorati per rarita\u0027 (-griglia); Effy Assist: le combo a cavallo non si bloccano piu\u0027 cambiando pet",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
                   },
                   {
                       "path":  "cuo.dll",
-                      "size":  4849152,
-                      "sha256":  "6FE64397388EDA4CFF4929F85AC753D644B20A400E27AC2B0980998085C826FF"
+                      "size":  4882944,
+                      "sha256":  "0936CB989E5F27E5C70FA11B84D8DFE5EC5DE2A928806141BBC2ABAE5A2F9147"
                   },
                   {
                       "path":  "cuo.exe",
@@ -74,8 +74,8 @@
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.dll",
-                      "size":  2818048,
-                      "sha256":  "19FA35DD6FFEF8CEC3E23339D3C920E5469262521459DD4A958C5E19C4472D7B"
+                      "size":  2824704,
+                      "sha256":  "F2E5BD4FABE0718C0DF4F12A24E2918ACCDD1F51AF15B29CDA35AB6CE8CF3507"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.Launcher.exe",
