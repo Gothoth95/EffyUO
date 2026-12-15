@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.13-2133",
-    "message":  "Effy Assist: nuovo Autoloot, proprieta\u0027 da scrivere o copiare da un oggetto, regole pronte e prova sugli oggetti",
+    "version":  "2026.12.15-1100",
+    "message":  "Client: nuova grafica delle gump degli script, usata dallo script Dragon Nest v68",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
                   },
                   {
                       "path":  "cuo.dll",
-                      "size":  4935680,
-                      "sha256":  "20856789201E7DF96E9828845702AABAB02FAD98AC476293670845297B30C2A7"
+                      "size":  4938752,
+                      "sha256":  "E86C68B431F9DBC15E9297DA6254F7B2A4A910B4160ED3EFCF43B89F0DD2C8C5"
                   },
                   {
                       "path":  "cuo.exe",
