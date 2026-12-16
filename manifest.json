@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.16-1722",
-    "message":  "Effy Assist: nelle combo le condizioni si scelgono da un riquadro nella pagina, senza sottomenu che si chiudono",
+    "version":  "2026.12.16-1944",
+    "message":  "Effy Assist: combo con blocco del passo, distanza minima e massima, cursore benefico/ostile, magie lunghe corrette; le cure non vanno mai sui nemici",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -74,8 +74,8 @@
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.dll",
-                      "size":  2953216,
-                      "sha256":  "CA75EA9B9594CB671760AE397DC9DB58F6C6A137F70B03629904AE49EBBA64EC"
+                      "size":  2965504,
+                      "sha256":  "9C556AB6038FA248BAD6FEDB00A29A8C6C1361920726FAE51AAD4A46D2EAC1D4"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.Launcher.exe",
