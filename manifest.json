@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.16-1658",
-    "message":  "Effy Assist: combo con un passo per clic (tenendo premuto le alterna), menu a tendina che si aprono sempre al primo clic",
+    "version":  "2026.12.16-1722",
+    "message":  "Effy Assist: nelle combo le condizioni si scelgono da un riquadro nella pagina, senza sottomenu che si chiudono",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -74,8 +74,8 @@
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.dll",
-                      "size":  2952704,
-                      "sha256":  "6B17DB45FC193EED5DCBCAE2229779747253DABEBDAA76608E1668EFE623230A"
+                      "size":  2953216,
+                      "sha256":  "CA75EA9B9594CB671760AE397DC9DB58F6C6A137F70B03629904AE49EBBA64EC"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.Launcher.exe",
