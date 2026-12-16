@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.16-1442",
-    "message":  "Effy Assist: amici automatici (verdi e gilde scelte), guida nel costruttore di combo; Client: guida ai timer",
+    "version":  "2026.12.16-1544",
+    "message":  "Effy Assist: tasto Crea bottone per script, dress, organizer e agent; Client: bottoni dell\u0027assistant sullo schermo",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
                   },
                   {
                       "path":  "cuo.dll",
-                      "size":  4954112,
-                      "sha256":  "A3B29603ECB045574213A793C947EF64BDA4245D9B96A078346EEECAA571C1C5"
+                      "size":  4956160,
+                      "sha256":  "BC4106936FBCA0FBE41BBAE6BE9F74DB47406F82CDE596F5552A0F9C86E98D1A"
                   },
                   {
                       "path":  "cuo.exe",
@@ -74,8 +74,8 @@
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.dll",
-                      "size":  2931200,
-                      "sha256":  "C1EA9F02AD737A818C72BB5560B2A256D3F511E1C004568E394447E9941F2DA1"
+                      "size":  2946560,
+                      "sha256":  "4951A0FE565570A91C69831F0F39BC5B119FDCF3D36CDC9100BB915FA72CDAB5"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.Launcher.exe",
