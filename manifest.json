@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.15-1100",
-    "message":  "Client: nuova grafica delle gump degli script, usata dallo script Dragon Nest v68",
+    "version":  "2026.12.16-1442",
+    "message":  "Effy Assist: amici automatici (verdi e gilde scelte), guida nel costruttore di combo; Client: guida ai timer",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
                   },
                   {
                       "path":  "cuo.dll",
-                      "size":  4938752,
-                      "sha256":  "E86C68B431F9DBC15E9297DA6254F7B2A4A910B4160ED3EFCF43B89F0DD2C8C5"
+                      "size":  4954112,
+                      "sha256":  "A3B29603ECB045574213A793C947EF64BDA4245D9B96A078346EEECAA571C1C5"
                   },
                   {
                       "path":  "cuo.exe",
@@ -74,8 +74,8 @@
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.dll",
-                      "size":  2887168,
-                      "sha256":  "22E31E19F4975AC95CD05CF9FB69FD00EEB9E3A9500BA0FFABF4CA04A2C279A3"
+                      "size":  2931200,
+                      "sha256":  "C1EA9F02AD737A818C72BB5560B2A256D3F511E1C004568E394447E9941F2DA1"
                   },
                   {
                       "path":  "Data/Plugins/ClassicAssist/ClassicAssist.Launcher.exe",
