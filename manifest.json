@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.16-1544",
-    "message":  "Effy Assist: tasto Crea bottone per script, dress, organizer e agent; Client: bottoni dell\u0027assistant sullo schermo",
+    "version":  "2026.12.16-1556",
+    "message":  "Client: opzione per non chiudere da sole le barre vita dei friends e ritrovarle al prossimo login",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
                   },
                   {
                       "path":  "cuo.dll",
-                      "size":  4956160,
-                      "sha256":  "BC4106936FBCA0FBE41BBAE6BE9F74DB47406F82CDE596F5552A0F9C86E98D1A"
+                      "size":  4966400,
+                      "sha256":  "C05FC388FBC97857E3F02944A05F1D5A5F6F5A9DB8BA51AED7A8828ADD5B79E2"
                   },
                   {
                       "path":  "cuo.exe",
