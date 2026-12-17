@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.16-1944",
-    "message":  "Effy Assist: combo con blocco del passo, distanza minima e massima, cursore benefico/ostile, magie lunghe corrette; le cure non vanno mai sui nemici",
+    "version":  "2026.12.17-2056",
+    "message":  "Client: chi ti attacca non diventa piu\u0027 il last target; barra piccola del target precedente sopra quella del target",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
                   },
                   {
                       "path":  "cuo.dll",
-                      "size":  4966400,
-                      "sha256":  "C05FC388FBC97857E3F02944A05F1D5A5F6F5A9DB8BA51AED7A8828ADD5B79E2"
+                      "size":  4972032,
+                      "sha256":  "6AB8A9BBE2A330B0E6535F884AFE62B46E263CB044899460D31E4FA9B8C5046E"
                   },
                   {
                       "path":  "cuo.exe",
