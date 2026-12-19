@@ -1,6 +1,6 @@
 {
- "version": "2026.12.19-2348",
- "message": "Effy Assist: convertitore di script di Legion (TazUO) nella scheda Macro; Enhanced Map: nemici avvistati condivisi",
+ "version": "2026.12.20-0050",
+ "message": "Enhanced Map: nomi utente sulla mappa, panico ovunque (Ctrl+Spazio), tasti a scelta, confronto delle versioni del gruppo",
  "files": [
   {
    "path": "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
   },
   {
    "path": "cuo.dll",
-   "size": 5083136,
-   "sha256": "B0529640BF03594644571A995BE26D08FC6436AA654966F4539197243BEC39F4"
+   "size": 5094400,
+   "sha256": "B9B981377CD2A14BB2703919A9E23ADA9EEDFB0DD9EBAE8EA723A64D2233223B"
   },
   {
    "path": "cuo.exe",
