@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.17-2056",
-    "message":  "Client: chi ti attacca non diventa piu\u0027 il last target; barra piccola del target precedente sopra quella del target",
+    "version":  "2026.12.19-1239",
+    "message":  "Client: muri di magia, trappole e marker a terra con grafica e colore a scelta (-muri, -trappole, -marker, -unmarker); -help con la lista dei comandi",
     "files":  [
                   {
                       "path":  "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
                   },
                   {
                       "path":  "cuo.dll",
-                      "size":  4972032,
-                      "sha256":  "6AB8A9BBE2A330B0E6535F884AFE62B46E263CB044899460D31E4FA9B8C5046E"
+                      "size":  5025280,
+                      "sha256":  "5626911C2E81FB1D2C0E305F6AA5ECB06EA3F1305C01D86F40A26D508BA755D7"
                   },
                   {
                       "path":  "cuo.exe",
