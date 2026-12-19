@@ -1,6 +1,6 @@
 {
- "version": "2026.12.19-1515",
- "message": "Effy Assist: gli script trovano i moduli Python (os, json, threading...) senza installare niente",
+ "version": "2026.12.19-1541",
+ "message": "Client: l'archer puo' correre, i passi si fermano da soli quando il colpo e' pronto (serve lo script EffyDrop)",
  "files": [
   {
    "path": "Avvia - ClassicAssist.bat",
@@ -35,7 +35,7 @@
   {
    "path": "cuo.dll",
    "size": 5025280,
-   "sha256": "5626911C2E81FB1D2C0E305F6AA5ECB06EA3F1305C01D86F40A26D508BA755D7"
+   "sha256": "11E4F1FB7827CB6C3AFFB8C33F4C03BF58E744C598787A4DD75B35C02E545822"
   },
   {
    "path": "cuo.exe",
