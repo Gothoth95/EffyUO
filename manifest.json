@@ -1,6 +1,6 @@
 {
- "version": "2026.12.19-1541",
- "message": "Client: l'archer puo' correre, i passi si fermano da soli quando il colpo e' pronto (serve lo script EffyDrop)",
+ "version": "2026.12.19-1852",
+ "message": "Effy Assist non si chiude piu' per sbaglio: la X riduce a icona, si chiude insieme al gioco",
  "files": [
   {
    "path": "Avvia - ClassicAssist.bat",
@@ -75,7 +75,7 @@
   {
    "path": "Data/Plugins/ClassicAssist/ClassicAssist.dll",
    "size": 2964992,
-   "sha256": "BD4D041903508F49CD815E41BAA8CEB8DB832244250E9F9730E9AD46C3AE044F"
+   "sha256": "A25E48424E4D42078E84DE38FDFE5E8255275188CA7C870E8544CA3593D16EDF"
   },
   {
    "path": "Data/Plugins/ClassicAssist/ClassicAssist.Launcher.exe",
