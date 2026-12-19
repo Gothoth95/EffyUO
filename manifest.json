@@ -1,6 +1,6 @@
 {
- "version": "2026.12.19-1852",
- "message": "Effy Assist non si chiude piu' per sbaglio: la X riduce a icona, si chiude insieme al gioco",
+ "version": "2026.12.19-2243",
+ "message": "Enhanced Map nel client: gruppo sulla mappa, avvisi, panico, segni e chat (pulsante EMap in alto, oppure -emap)",
  "files": [
   {
    "path": "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
   },
   {
    "path": "cuo.dll",
-   "size": 5025280,
-   "sha256": "11E4F1FB7827CB6C3AFFB8C33F4C03BF58E744C598787A4DD75B35C02E545822"
+   "size": 5074432,
+   "sha256": "9D735789FB4295C7095FACC55B3ABC79CD380BD25C3D19AB6E40D5639A64C079"
   },
   {
    "path": "cuo.exe",
