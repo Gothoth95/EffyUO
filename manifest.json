@@ -1,6 +1,6 @@
 {
- "version": "2026.12.20-0050",
- "message": "Enhanced Map: nomi utente sulla mappa, panico ovunque (Ctrl+Spazio), tasti a scelta, confronto delle versioni del gruppo",
+ "version": "2026.12.20-1904",
+ "message": "Dragon Nest: figure dei mostri accanto alle armi (per lo script v83)",
  "files": [
   {
    "path": "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
   },
   {
    "path": "cuo.dll",
-   "size": 5094400,
-   "sha256": "B9B981377CD2A14BB2703919A9E23ADA9EEDFB0DD9EBAE8EA723A64D2233223B"
+   "size": 5095936,
+   "sha256": "B3ABFF4318EA53C6896A83896A5EFC1754216570B9E1DA228F5359B626A8C447"
   },
   {
    "path": "cuo.exe",
