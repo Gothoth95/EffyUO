@@ -1,6 +1,6 @@
 {
- "version": "2026.12.20-1904",
- "message": "Dragon Nest: figure dei mostri accanto alle armi (per lo script v83)",
+ "version": "2026.12.20-2129",
+ "message": "Finestra Durabilita dal paperdoll con Ripara (Repair Bench come il Dragon Nest)",
  "files": [
   {
    "path": "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
   },
   {
    "path": "cuo.dll",
-   "size": 5095936,
-   "sha256": "B3ABFF4318EA53C6896A83896A5EFC1754216570B9E1DA228F5359B626A8C447"
+   "size": 5101056,
+   "sha256": "3499066B7463B063D2CF646B57EDBFAE7D253BDD5295FCA1110515780FC424AB"
   },
   {
    "path": "cuo.exe",
@@ -70,12 +70,12 @@
   {
    "path": "Data/Plugins/ClassicAssist/ClassicAssist.Controls.dll",
    "size": 72192,
-   "sha256": "63562DC930868DB04099CC1AB50473B00F0B8E4A347727DEA101F2853D4072A5"
+   "sha256": "8BB3DF21DAF8A5170BCCEEA6C6AA0C7912E39A4C946A3D50A65C09C14B5ACAFB"
   },
   {
    "path": "Data/Plugins/ClassicAssist/ClassicAssist.dll",
-   "size": 3150336,
-   "sha256": "76AA24B2B7E5D51225BC40F75EE2A182017083D6F76B6034D46680FAF4C4FF7F"
+   "size": 3164672,
+   "sha256": "5F70909A1A626F6417A6BA185696CB1AA0FB055F1CB17E5ECD5D28218234FC7C"
   },
   {
    "path": "Data/Plugins/ClassicAssist/ClassicAssist.Launcher.exe",
@@ -89,8 +89,8 @@
   },
   {
    "path": "Data/Plugins/ClassicAssist/ClassicAssist.Shared.dll",
-   "size": 279040,
-   "sha256": "D123A7086511A0D5613D99FC83DFD8799F3644B10D6DBDF3AF545EF797295E34"
+   "size": 278016,
+   "sha256": "0A64708A218197F11274FA3FE83F46843E09794EC305DC248A2760988BBF2E7E"
   },
   {
    "path": "Data/Plugins/ClassicAssist/classicassist_api.py",
