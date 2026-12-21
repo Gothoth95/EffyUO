@@ -1,6 +1,6 @@
 {
- "version": "2026.12.21-1305",
- "message": "Enhanced Map: case salvate e importate (470) col bordo, chat a parte ridimensionabile, marker standard per tutti",
+ "version": "2026.12.21-2141",
+ "message": "Marker a terra sotto mobili e oggetti (non piu sopra draghi e punte)",
  "files": [
   {
    "path": "Avvia - ClassicAssist.bat",
@@ -35,7 +35,7 @@
   {
    "path": "cuo.dll",
    "size": 5114368,
-   "sha256": "A878047E8B1F44197FAD34D9235C371E39F28EA31320466F0811A8DD5EDDD779"
+   "sha256": "6F0BDEAA64FE01535E46011BCD07BCC09458874CC41202527B80601C2A38EDAF"
   },
   {
    "path": "cuo.exe",
