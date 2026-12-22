@@ -1,6 +1,6 @@
 {
- "version": "2026.12.21-2141",
- "message": "Marker a terra sotto mobili e oggetti (non piu sopra draghi e punte)",
+ "version": "2026.12.22-1807",
+ "message": "Case non piu mancanti arrivando di corsa, clic sulle figure delle finestre senza refresh",
  "files": [
   {
    "path": "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
   },
   {
    "path": "cuo.dll",
-   "size": 5114368,
-   "sha256": "6F0BDEAA64FE01535E46011BCD07BCC09458874CC41202527B80601C2A38EDAF"
+   "size": 5114880,
+   "sha256": "2A214A09C4A7F2C23AAC8A784CB533D9AF1F8FD785F3F2DAD59A1F04DEF9DEB3"
   },
   {
    "path": "cuo.exe",
