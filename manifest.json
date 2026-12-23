@@ -1,6 +1,6 @@
 {
- "version": "2026.12.22-1807",
- "message": "Case non piu mancanti arrivando di corsa, clic sulle figure delle finestre senza refresh",
+ "version": "2026.12.23-1731",
+ "message": "Marker a terra: esporta e importa con un file da dare ad altri (-marker lista)",
  "files": [
   {
    "path": "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
   },
   {
    "path": "cuo.dll",
-   "size": 5114880,
-   "sha256": "2A214A09C4A7F2C23AAC8A784CB533D9AF1F8FD785F3F2DAD59A1F04DEF9DEB3"
+   "size": 5122560,
+   "sha256": "554F046D8E2134C424953E65E7EEAF7EFBBB4CE915B63659C7E9C18758A66F25"
   },
   {
    "path": "cuo.exe",
