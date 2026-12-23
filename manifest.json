@@ -1,6 +1,6 @@
 {
- "version": "2026.12.23-2338",
- "message": "Comando -public e opzione in Speech per nascondere la chat public",
+ "version": "2026.12.24-0006",
+ "message": "Effy Assist: comandi ColorObject e UncolorObject per colorare gli oggetti dagli script",
  "files": [
   {
    "path": "Avvia - ClassicAssist.bat",
@@ -35,7 +35,7 @@
   {
    "path": "cuo.dll",
    "size": 5124608,
-   "sha256": "4497BD521598298F2881CEB4C7179C0A87CC1552ED80C4F1B1D92E2B53A8D25A"
+   "sha256": "2E7F5AFAA1D932CB0CDF3809B1603F1BFEEF0CFBD3E78A51F55DCFAA8802BA5D"
   },
   {
    "path": "cuo.exe",
@@ -614,8 +614,8 @@
   },
   {
    "path": "Data/Plugins/ClassicAssist/ClassicAssist.dll",
-   "size": 3164672,
-   "sha256": "5F70909A1A626F6417A6BA185696CB1AA0FB055F1CB17E5ECD5D28218234FC7C"
+   "size": 3166208,
+   "sha256": "1AEE2C8B1FA4A0DF877851D66061EBF5B9B06BCDCA254C0EEE14859B1CECA1D6"
   },
   {
    "path": "Data/Plugins/ClassicAssist/ClassicAssist.Launcher.exe",
@@ -874,8 +874,8 @@
   },
   {
    "path": "Data/Plugins/ClassicAssist/it-IT/ClassicAssist.resources.dll",
-   "size": 51712,
-   "sha256": "3B8365232FB0BB6FFA40DEAA9386932A982D151BAC3D3D446E30C3CDCE9DA6CF"
+   "size": 52224,
+   "sha256": "D0E4536302AF5922EC309A98560725E7AF9902D9245378D55AFED43E52544C49"
   },
   {
    "path": "Data/Plugins/ClassicAssist/it-IT/ClassicAssist.Shared.resources.dll",
