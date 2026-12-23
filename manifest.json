@@ -1,6 +1,6 @@
 {
- "version": "2026.12.23-1731",
- "message": "Marker a terra: esporta e importa con un file da dare ad altri (-marker lista)",
+ "version": "2026.12.23-2338",
+ "message": "Comando -public e opzione in Speech per nascondere la chat public",
  "files": [
   {
    "path": "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
   },
   {
    "path": "cuo.dll",
-   "size": 5122560,
-   "sha256": "554F046D8E2134C424953E65E7EEAF7EFBBB4CE915B63659C7E9C18758A66F25"
+   "size": 5124608,
+   "sha256": "4497BD521598298F2881CEB4C7179C0A87CC1552ED80C4F1B1D92E2B53A8D25A"
   },
   {
    "path": "cuo.exe",
