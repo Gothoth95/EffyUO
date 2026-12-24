@@ -1,6 +1,6 @@
 {
- "version": "2026.12.24-0006",
- "message": "Effy Assist: comandi ColorObject e UncolorObject per colorare gli oggetti dagli script",
+ "version": "2026.12.24-1404",
+ "message": "Pet e mob piu piccoli: tre opzioni con grandezza a scelta (Options, General, Mobiles)",
  "files": [
   {
    "path": "Avvia - ClassicAssist.bat",
@@ -20,7 +20,7 @@
   {
    "path": "ClassicUO.Renderer.dll",
    "size": 216064,
-   "sha256": "6F2DE6ABD3B8F096926A3085CA392E6D1391A465FCB7459C32C8FE840F34DD98"
+   "sha256": "61B850F6FFBC9514A17EEC285DEBA9F8724901E04D29CD1B798FD0073AAFFDB5"
   },
   {
    "path": "ClassicUO.Utility.dll",
@@ -34,8 +34,8 @@
   },
   {
    "path": "cuo.dll",
-   "size": 5124608,
-   "sha256": "2E7F5AFAA1D932CB0CDF3809B1603F1BFEEF0CFBD3E78A51F55DCFAA8802BA5D"
+   "size": 5132800,
+   "sha256": "625D1FEDD9294411482749C67CE5609B5178E4C445AC4C6A5089F296B04450E2"
   },
   {
    "path": "cuo.exe",
