@@ -1,6 +1,6 @@
 {
- "version": "2026.12.24-1404",
- "message": "Pet e mob piu piccoli: tre opzioni con grandezza a scelta (Options, General, Mobiles)",
+ "version": "2026.12.26-0011",
+ "message": "Corpi dei player centrati sulla casella vera, clic allineato, auto open dei corpi rifatto, corretto un crash al login",
  "files": [
   {
    "path": "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
   },
   {
    "path": "cuo.dll",
-   "size": 5132800,
-   "sha256": "625D1FEDD9294411482749C67CE5609B5178E4C445AC4C6A5089F296B04450E2"
+   "size": 5138432,
+   "sha256": "0C96AD70ADDD5838F919D6CFFB2268228F4B13B4A1C1A61BB62F127100793E83"
   },
   {
    "path": "cuo.exe",
