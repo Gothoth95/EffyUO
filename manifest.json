@@ -1,6 +1,6 @@
 {
- "version": "2026.12.26-0011",
- "message": "Corpi dei player centrati sulla casella vera, clic allineato, auto open dei corpi rifatto, corretto un crash al login",
+ "version": "2026.12.26-1236",
+ "message": "Forme ninja, pet e mob veloci non saltano piu le caselle",
  "files": [
   {
    "path": "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
   },
   {
    "path": "cuo.dll",
-   "size": 5138432,
-   "sha256": "0C96AD70ADDD5838F919D6CFFB2268228F4B13B4A1C1A61BB62F127100793E83"
+   "size": 5139456,
+   "sha256": "BCA96E4C62729AF1D46CA67529E4028EE22B3F5B5E2A0AD375DA2FC6941C28F0"
   },
   {
    "path": "cuo.exe",
