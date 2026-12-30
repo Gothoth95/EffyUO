@@ -1215,21 +1215,6 @@ def Pathfinding():
     pass
 
 
-def SetAvoidObstacles(enabled):
-    """Accende (True) o spegne (False) "Avoid obstacles" nel client."""
-    pass
-
-
-def ToggleAvoidObstacles():
-    """Inverte "Avoid obstacles" nel client."""
-    pass
-
-
-def AvoidObstacles():
-    """True o False: stato di "Avoid obstacles" nel client; None se il client non risponde."""
-    pass
-
-
 def ToggleForceWalk():
     pass
 
