@@ -1,6 +1,6 @@
 {
- "version": "2026.12.30-1237",
- "message": "Script: comandi Avoid obstacles (accendi, spegni, leggi). Case: non perdono piu pezzi quando il server le rimanda",
+ "version": "2026.12.30-1315",
+ "message": "Case: quelle gia viste si vedono subito da lontano, senza aspettare che il server le mandi",
  "files": [
   {
    "path": "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
   },
   {
    "path": "cuo.dll",
-   "size": 5142016,
-   "sha256": "87E99CDEF985D6538FF7D347F51AC92330C3D32CEFD7D302EEBEE64DB19870B5"
+   "size": 5147136,
+   "sha256": "678C97C28E9D29CEFC0FFF5C9F23DA42C79F93C701EAD9D5000D2FBF1174C830"
   },
   {
    "path": "cuo.exe",
