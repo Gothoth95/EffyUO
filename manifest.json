@@ -1,6 +1,6 @@
 {
- "version": "2026.12.26-1236",
- "message": "Forme ninja, pet e mob veloci non saltano piu le caselle",
+ "version": "2026.12.30-1237",
+ "message": "Script: comandi Avoid obstacles (accendi, spegni, leggi). Case: non perdono piu pezzi quando il server le rimanda",
  "files": [
   {
    "path": "Avvia - ClassicAssist.bat",
@@ -34,8 +34,8 @@
   },
   {
    "path": "cuo.dll",
-   "size": 5139456,
-   "sha256": "BCA96E4C62729AF1D46CA67529E4028EE22B3F5B5E2A0AD375DA2FC6941C28F0"
+   "size": 5142016,
+   "sha256": "87E99CDEF985D6538FF7D347F51AC92330C3D32CEFD7D302EEBEE64DB19870B5"
   },
   {
    "path": "cuo.exe",
@@ -614,8 +614,8 @@
   },
   {
    "path": "Data/Plugins/ClassicAssist/ClassicAssist.dll",
-   "size": 3166208,
-   "sha256": "1AEE2C8B1FA4A0DF877851D66061EBF5B9B06BCDCA254C0EEE14859B1CECA1D6"
+   "size": 3169792,
+   "sha256": "8FB3CAB6DA0B6ED01F39D818DFC0BAC2AC30F7737E370E9B19E998F34ED9ED1E"
   },
   {
    "path": "Data/Plugins/ClassicAssist/ClassicAssist.Launcher.exe",
@@ -634,8 +634,8 @@
   },
   {
    "path": "Data/Plugins/ClassicAssist/classicassist_api.py",
-   "size": 26460,
-   "sha256": "78EE7D4BE47757E40A4DB29C666AB94BD48B1CFA10202BBBF618AAB42ADEC047"
+   "size": 26790,
+   "sha256": "CD10CA6DBC4310BF86C46F06A28D959B6E457037F5E8CFCDED98CCFF5D509A43"
   },
   {
    "path": "Data/Plugins/ClassicAssist/CommandLine.dll",
@@ -874,8 +874,8 @@
   },
   {
    "path": "Data/Plugins/ClassicAssist/it-IT/ClassicAssist.resources.dll",
-   "size": 52224,
-   "sha256": "D0E4536302AF5922EC309A98560725E7AF9902D9245378D55AFED43E52544C49"
+   "size": 52736,
+   "sha256": "12601B6B594792ACC99D80F2740CD166F423A248CCF7EFA2795FC12DA516A65A"
   },
   {
    "path": "Data/Plugins/ClassicAssist/it-IT/ClassicAssist.Shared.resources.dll",
